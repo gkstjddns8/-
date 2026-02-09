@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BG Image Test</title>
+  <style>
+    html,body{height:100%;margin:0;background:#000;overflow:hidden;}
+    img{
+      width:100vw;height:100vh;
+      object-fit:contain;   /* 화면에 꽉 맞추되, 원본 비율 유지(잘림 없음) */
+      display:block;
+    }
+  </style>
+</head>
+<body>
+  <!-- bg_town.jpg를 이 HTML 파일과 같은 폴더(또는 상대경로 맞는 위치)에 두고 경로만 맞추면 됩니다 -->
+  <img src="bg_town.jpg" alt="bg" />
+</body>
+</html>
